@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>План подготовки на 7 дней · ПМ.03</title>
+  <meta name="description" content="Чек-лист на семь дней с задачами, ссылками, прогрессом и настраиваемой датой экзамена. Отметки сохраняются в браузере.">
+  <meta name="theme-color" content="#f4f8fc">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="read-bar" aria-hidden="true"><i data-read-progress></i></div>
+
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ПМ.03 — BIM и Renga, на главную"><span class="logo" data-logo></span></a>
+      <nav class="nav" id="siteNav" aria-label="Основная навигация">
+        <a class="nav-link" data-page="index.html" href="index.html">Главная</a>
+        <a class="nav-link" data-page="topics.html" href="topics.html">Темы</a>
+        <a class="nav-link" data-page="notes.html" href="notes.html">Конспект</a>
+        <a class="nav-link" data-page="renga.html" href="renga.html">Renga</a>
+        <a class="nav-link" data-page="exam.html" href="exam.html">Экзамен</a>
+        <a class="nav-link" data-page="trainer.html" href="trainer.html">Тренажёр</a>
+        <a class="nav-link" data-page="cards.html" href="cards.html">Карточки</a>
+        <details class="nav-more">
+          <summary class="nav-link" data-pages="cheatsheets.html,checklist.html,search.html,sources.html">Ещё
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="nav-more-menu">
+            <a data-page="cheatsheets.html" href="cheatsheets.html">Шпаргалки</a>
+            <a data-page="checklist.html" href="checklist.html">План на 7 дней</a>
+            <a data-page="search.html" href="search.html">Поиск</a>
+            <a data-page="sources.html" href="sources.html">Источники</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="search.html" title="Поиск (Ctrl+K)" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </a>
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Переключить тему" title="Тема">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+<section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span>/</span><span>План подготовки</span></nav>
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow">От базы до повторения</div>
+            <h1>План подготовки</h1>
+            <p class="lead">Семь дней, по 5–6 задач в каждом. Отмечайте выполненное — прогресс сохраняется в браузере. Дату экзамена можно изменить: план подстроит рекомендацию «сегодняшнего» дня.</p>
+            <div class="meta-row">
+              <span class="chip chip-brand" data-countdown>—</span>
+              <span class="chip">до экзамена <span data-exam-date>—</span></span>
+              <span class="chip">5 задач в день</span>
+              <span class="chip">35 задач</span>
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="cheatsheets.html">Шпаргалки</a>
+            <a class="btn btn-ghost" href="trainer.html">Тренажёр</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 980px">
+        <div class="check-summary">
+          <div class="ring" id="checkRing"><b id="checkRingText">0%</b></div>
+          <div style="min-width:0">
+            <h2 id="checkSummaryTitle" style="margin-top:0">Пока ничего не отмечено</h2>
+            <p id="checkSummaryText" class="muted mb-0">Начните с дня 1: база и нормативы. Отмечайте задачи по мере выполнения — прогресс сохраняется в браузере.</p>
+            <div class="progress mt-2"><i id="checkTotalBar" style="width:0%"></i></div>
+          </div>
+        </div>
+
+        <div class="panel mb-4">
+          <div class="note-grid" style="align-items:end">
+            <div class="field">
+              <label for="examDateInput">Дата экзамена</label>
+              <input type="date" id="examDateInput">
+              <small>По умолчанию стоит ориентировочная дата. Поставьте свою — она сохранится только в этом браузере.</small>
+            </div>
+            <div>
+              <div class="btn-row">
+                <button class="btn btn-primary btn-sm" type="button" id="saveExamDate">Сохранить дату</button>
+                <button class="btn btn-ghost btn-sm" type="button" id="resetExamDate">Вернуть по умолчанию</button>
+              </div>
+              <p class="muted tiny mt-2" id="checkTodayLabel">По календарю сегодня: день 1.</p>
+            </div>
+          </div>
+        </div>
+
+        <div id="checklistDays" aria-live="polite"></div>
+
+        <div class="btn-row mt-3">
+          <button class="btn btn-danger btn-sm" type="button" id="checkReset">Сбросить все отметки</button>
+          <a class="btn btn-ghost btn-sm" href="sources.html#gaps">Что важно знать о плане</a>
+        </div>
+
+        <div class="note-grid mt-4">
+          <div class="note-box">
+            <h4>Почему именно такой порядок</h4>
+            <p>Сначала база и данные модели — без них ответы превращаются в набор терминов. Потом Renga, потому что это половина практических вопросов. Затем стройка, технологии и передача в эксплуатацию. Последние два дня — только тренировка и повторение.</p>
+          </div>
+          <div class="note-box">
+            <h4>Как отмечать задачи</h4>
+            <p>Отмечайте задачу, только если можете объяснить её своими словами. Прочитанная страница — не то же самое, что закрытая задача. Если тема «плывёт», оставьте галочку снятой и вернитесь к ней.</p>
+          </div>
+        </div>
+
+        <div class="callout mt-3">
+          <strong>Если дней меньше семи.</strong> Не пытайтесь пройти всё. Сделайте день 1, день 2, день 3 и день 6. Из дня 4 возьмите коллизии и 4D/5D, из дня 5 — As-Built и AIM. Шпаргалки прочитайте полностью: они закрывают самые вероятные вопросы.
+        </div>
+
+        <div class="callout warn mt-3">
+          <strong>Если дней больше семи.</strong> Растяните план: один день — один блок, затем день отдыха и повторение. Не проходите все семь дней за два вечера: материал не успеет улечься. Повторение через сутки работает лучше, чем ещё один круг чтения.
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo" data-logo></span>
+          <p>Учебный сайт для подготовки к экзамену по ПМ.03. BIM, Renga и смежные модули — в одном месте.</p>
+        </div>
+        <div class="footer-links">
+          <a href="topics.html">Темы</a>
+          <a href="notes.html">Конспект</a>
+          <a href="renga.html">Renga</a>
+          <a href="exam.html">Экзамен</a>
+          <a href="trainer.html">Тренажёр</a>
+          <a href="cards.html">Карточки</a>
+          <a href="cheatsheets.html">Шпаргалки</a>
+          <a href="checklist.html">План</a>
+          <a href="search.html">Поиск</a>
+          <a href="sources.html">Источники</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> · учебные материалы</span>
+        <span>Не официальное пособие. Проверяйте данные по актуальной версии Renga и действующим нормативам.</span>
+      </div>
+    </div>
+  </footer>
+
+<script src="assets/js/data-core.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/checklist.js"></script>
+<script src="assets/js/supabase-config.js"></script>
+<script src="assets/js/cloud.js"></script>
+</body>
+</html>

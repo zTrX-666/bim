@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тренажёр ПМ.03 · тесты с объяснениями</title>
+  <meta name="description" content="Тест по BIM, Renga, строительству и эксплуатации: 10, 20, 40 или все вопросы, таймер, объяснения, работа над ошибками и сохранение результата.">
+  <meta name="theme-color" content="#f4f8fc">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="read-bar" aria-hidden="true"><i data-read-progress></i></div>
+
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ПМ.03 — BIM и Renga, на главную"><span class="logo" data-logo></span></a>
+      <nav class="nav" id="siteNav" aria-label="Основная навигация">
+        <a class="nav-link" data-page="index.html" href="index.html">Главная</a>
+        <a class="nav-link" data-page="topics.html" href="topics.html">Темы</a>
+        <a class="nav-link" data-page="notes.html" href="notes.html">Конспект</a>
+        <a class="nav-link" data-page="renga.html" href="renga.html">Renga</a>
+        <a class="nav-link" data-page="exam.html" href="exam.html">Экзамен</a>
+        <a class="nav-link" data-page="trainer.html" href="trainer.html">Тренажёр</a>
+        <a class="nav-link" data-page="cards.html" href="cards.html">Карточки</a>
+        <details class="nav-more">
+          <summary class="nav-link" data-pages="cheatsheets.html,checklist.html,search.html,sources.html">Ещё
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="nav-more-menu">
+            <a data-page="cheatsheets.html" href="cheatsheets.html">Шпаргалки</a>
+            <a data-page="checklist.html" href="checklist.html">План на 7 дней</a>
+            <a data-page="search.html" href="search.html">Поиск</a>
+            <a data-page="sources.html" href="sources.html">Источники</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="search.html" title="Поиск (Ctrl+K)" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </a>
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Переключить тему" title="Тема">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+<section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span>/</span><span>Тренажёр</span></nav>
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow">133 вопроса · объяснения · работа над ошибками</div>
+            <h1>Тренажёр ПМ.03</h1>
+            <p class="lead">Тест по проектированию, стройке, эксплуатации, Renga и смежным темам. Выберите режим, отвечайте и разбирайте ошибки — прогресс сохраняется в браузере.</p>
+            <div class="meta-row">
+              <span class="chip chip-brand">10 / 20 / 40 / все</span>
+              <span class="chip">темы</span>
+              <span class="chip">таймер</span>
+              <span class="chip">ошибки</span>
+            </div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="exam.html#bank">Банк вопросов</a>
+            <a class="btn btn-ghost" href="cards.html">Карточки</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container quiz-shell">
+        <div id="setupView">
+          <div class="card quiz-setup">
+            <div class="eyebrow">Настройка</div>
+            <h2>Соберите тест под задачу</h2>
+            <p class="muted">Если времени мало — 10 вопросов. Если хотите проверить всё — 40 или весь банк. Режим ошибок появляется после первой попытки.</p>
+
+            <div class="setup-grid">
+              <div class="field">
+                <label for="modeSelect">Режим</label>
+                <select id="modeSelect">
+                  <option value="10" selected>10 вопросов · быстрый</option>
+                  <option value="20">20 вопросов · средний</option>
+                  <option value="40">40 вопросов · полный</option>
+                  <option value="all">Все вопросы</option>
+                  <option value="mistakes">Работа над ошибками</option>
+                </select>
+                <small>Вопросы перемешиваются. В режиме ошибок — только те, где вы ошиблись.</small>
+              </div>
+              <div class="field">
+                <label for="topicSelect">Тема</label>
+                <select id="topicSelect">
+                  <option value="all">Все темы</option>
+                </select>
+                <small>Можно сузить тест до Renga, нормативов или смежных МДК.</small>
+              </div>
+            </div>
+
+            <div class="check-row">
+              <input type="checkbox" id="timerToggle">
+              <label for="timerToggle">Таймер: 60 секунд на вопрос
+                <small>Если выключен, показывается общее время теста. Таймер не блокирует разбор — после ответа время останавливается.</small>
+              </label>
+            </div>
+
+            <div class="divider"></div>
+            <p id="setupStats" class="search-meta">Пока нет попыток.</p>
+
+            <div class="btn-row mt-2">
+              <button class="btn btn-primary btn-lg" type="button" id="startBtn">Начать тест</button>
+              <a class="btn btn-ghost" href="notes.html">Вернуться к конспекту</a>
+            </div>
+          </div>
+
+          <div class="note-grid mt-3">
+            <div class="note-box">
+              <h4>Как считается оценка</h4>
+              <ul class="tick-list">
+                <li>90–100% — «5».</li>
+                <li>75–89% — «4».</li>
+                <li>60–74% — «3».</li>
+                <li>Ниже 60% — нужно повторить темы.</li>
+              </ul>
+            </div>
+            <div class="note-box">
+              <h4>Клавиатура</h4>
+              <ul class="tick-list">
+                <li><span class="kbd">1</span>–<span class="kbd">4</span> — выбрать ответ.</li>
+                <li><span class="kbd">Enter</span> — проверить или перейти дальше.</li>
+                <li>После ответа появится объяснение и правильный вариант.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout mt-3">
+            <strong>Что сохраняется.</strong> Количество попыток, лучший результат, общая точность и список вопросов с ошибками. Всё хранится локально в браузере; на другом устройстве прогресс будет свой.
+          </div>
+        </div>
+
+        <div id="quizView" hidden>
+          <div class="quiz-top">
+            <span class="chip chip-brand" id="qTopic">Тема</span>
+            <span class="quiz-counter" id="qCounter">Вопрос 1 из 10</span>
+            <span class="quiz-timer" id="qTimer">⏱ 00:00</span>
+          </div>
+          <div class="progress mb-3"><i id="qProgress"></i></div>
+
+          <div class="card question-card">
+            <div class="question-text" id="questionText">Текст вопроса</div>
+            <div class="options" id="options"></div>
+            <div class="explain" id="explain" hidden></div>
+            <div class="quiz-actions">
+              <button class="btn btn-primary" type="button" id="checkBtn" disabled>Проверить ответ</button>
+              <button class="btn btn-primary" type="button" id="nextBtn" hidden>Следующий вопрос →</button>
+              <button class="btn btn-ghost btn-sm" type="button" id="abortBtn">Прервать тест</button>
+            </div>
+            <div class="quiz-hint mt-2" id="quizHint">Выберите ответ клавишами <span class="kbd">1</span>–<span class="kbd">4</span>, затем <span class="kbd">Enter</span>.</div>
+          </div>
+
+          <div class="callout mt-3">
+            <strong>Не угадывайте слишком быстро.</strong> Если сомневаетесь, проговорите определение и пример — часто правильный вариант становится очевиден. После ответа прочитайте объяснение, даже если ответили верно.
+          </div>
+        </div>
+
+        <div id="resultView" hidden>
+          <div class="card quiz-result">
+            <div class="result-grade" id="resultGrade">5</div>
+            <div class="result-score" id="resultScore">0%</div>
+            <h2 id="resultTitle">Результат</h2>
+            <div class="result-stats" id="resultStats"></div>
+            <div class="result-breakdown" id="resultBreakdown"></div>
+            <div class="wrong-list" id="wrongList"></div>
+
+            <div class="cards-actions">
+              <button class="btn btn-primary" type="button" id="retryBtn">Повторить этот тест</button>
+              <button class="btn btn-secondary" type="button" id="retryMistakesBtn" hidden>Повторить мои ошибки</button>
+              <button class="btn btn-ghost" type="button" id="newTestBtn">Новый тест</button>
+            </div>
+          </div>
+
+          <div class="callout mt-3">
+            <strong>Что делать с ошибками.</strong> Не просто нажмите «Повторить». Найдите тему ошибки в конспекте, прочитайте один абзац и проговорите правильный ответ вслух. Затем вернитесь в режим ошибок.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo" data-logo></span>
+          <p>Учебный сайт для подготовки к экзамену по ПМ.03. BIM, Renga и смежные модули — в одном месте.</p>
+        </div>
+        <div class="footer-links">
+          <a href="topics.html">Темы</a>
+          <a href="notes.html">Конспект</a>
+          <a href="renga.html">Renga</a>
+          <a href="exam.html">Экзамен</a>
+          <a href="trainer.html">Тренажёр</a>
+          <a href="cards.html">Карточки</a>
+          <a href="cheatsheets.html">Шпаргалки</a>
+          <a href="checklist.html">План</a>
+          <a href="search.html">Поиск</a>
+          <a href="sources.html">Источники</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> · учебные материалы</span>
+        <span>Не официальное пособие. Проверяйте данные по актуальной версии Renga и действующим нормативам.</span>
+      </div>
+    </div>
+  </footer>
+
+<script src="assets/js/data-core.js"></script>
+<script src="assets/js/data-quiz.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/trainer.js"></script>
+<script src="assets/js/supabase-config.js"></script>
+<script src="assets/js/cloud.js"></script>
+</body>
+</html>

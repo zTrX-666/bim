@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шпаргалки ПМ.03 · последнее повторение</title>
+  <meta name="description" content="Сжатые шпаргалки: определения, LOD, 4D/5D, верификация и валидация, коллизии, нормативы, Renga, цифры и As-Built.">
+  <meta name="theme-color" content="#f4f8fc">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="read-bar" aria-hidden="true"><i data-read-progress></i></div>
+
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ПМ.03 — BIM и Renga, на главную"><span class="logo" data-logo></span></a>
+      <nav class="nav" id="siteNav" aria-label="Основная навигация">
+        <a class="nav-link" data-page="index.html" href="index.html">Главная</a>
+        <a class="nav-link" data-page="topics.html" href="topics.html">Темы</a>
+        <a class="nav-link" data-page="notes.html" href="notes.html">Конспект</a>
+        <a class="nav-link" data-page="renga.html" href="renga.html">Renga</a>
+        <a class="nav-link" data-page="exam.html" href="exam.html">Экзамен</a>
+        <a class="nav-link" data-page="trainer.html" href="trainer.html">Тренажёр</a>
+        <a class="nav-link" data-page="cards.html" href="cards.html">Карточки</a>
+        <details class="nav-more">
+          <summary class="nav-link" data-pages="cheatsheets.html,checklist.html,search.html,sources.html">Ещё
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="nav-more-menu">
+            <a data-page="cheatsheets.html" href="cheatsheets.html">Шпаргалки</a>
+            <a data-page="checklist.html" href="checklist.html">План на 7 дней</a>
+            <a data-page="search.html" href="search.html">Поиск</a>
+            <a data-page="sources.html" href="sources.html">Источники</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="search.html" title="Поиск (Ctrl+K)" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </a>
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Переключить тему" title="Тема">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+<section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span>/</span><span>Шпаргалки</span></nav>
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow">Последнее повторение · сжато и по делу</div>
+            <h1>Шпаргалки ПМ.03</h1>
+            <p class="lead">Десять листов, которые закрывают самые частые вопросы: определения, LOD, 4D/5D, верификация, коллизии, нормативы, Renga, цифры, As-Built и формула ответа. Всё в одном экране или на одной распечатке.</p>
+            <div class="meta-row">
+              <span class="chip chip-brand">10 блоков</span>
+              <span class="chip chip-blue">готово к печати</span>
+              <span class="chip">без воды</span>
+              <span class="chip">сверено с конспектом</span>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" type="button" data-print>Печать шпаргалок</button>
+            <a class="btn btn-secondary" href="checklist.html">План на 7 дней</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="feature-strip">
+          <div><b>6</b><span>уровней LOD</span></div>
+          <div><b>3</b><span>вида коллизий</span></div>
+          <div><b>9</b><span>документов в нормативах</span></div>
+          <div><b>5</b><span>шагов ответа</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="panel panel-soft">
+          <div class="meta-line" style="margin-top:0">
+            <strong style="color:var(--text)">Быстрый переход:</strong>
+            <a href="#terms">Определения</a>
+            <a href="#lod">LOD</a>
+            <a href="#dims">4D/5D</a>
+            <a href="#verification">Верификация</a>
+            <a href="#collisions">Коллизии</a>
+            <a href="#norms">Нормативы</a>
+            <a href="#renga">Renga</a>
+            <a href="#numbers">Цифры</a>
+            <a href="#asbuilt">As-Built</a>
+            <a href="#formula">Формула</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cheat-grid">
+
+          <section class="cheat-sheet anchor-offset" id="terms">
+            <h3><span class="badge badge-brand">01</span> Определения, которые спрашивают чаще всего</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Термин</th><th>Короткий ответ</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>BIM</strong></td><td>Цифровое представление физических и функциональных характеристик объекта: геометрия + атрибуты + связи + процессы работы с моделью.</td></tr>
+                  <tr><td><strong>ТИМ</strong></td><td>Технология информационного моделирования. Российский нормативный термин, близкий к BIM.</td></tr>
+                  <tr><td><strong>ЦИМ</strong></td><td>Цифровая информационная модель здания или сооружения, создаваемая на проектировании.</td></tr>
+                  <tr><td><strong>ИЦММ</strong></td><td>Инженерная цифровая модель местности: рельеф, коммуникации, ситуация на участке.</td></tr>
+                  <tr><td><strong>LOD</strong></td><td>Уровень проработки: набор требований к полноте проработки элемента модели, связанный со стадией и задачами.</td></tr>
+                  <tr><td><strong>BEP</strong></td><td>План реализации BIM-проекта: цели, LOD, роли, правила именования, форматы обмена, СОД.</td></tr>
+                  <tr><td><strong>СОД / CDE</strong></td><td>Среда общих данных: единое хранилище моделей и документов с версиями, правами и статусами.</td></tr>
+                  <tr><td><strong>IFC</strong></td><td>Открытый формат обмена BIM-моделями между программами. Не заменяет рабочий файл проекта.</td></tr>
+                  <tr><td><strong>BCF</strong></td><td>Формат замечаний, привязанных к элементу, виду и координатам. Машиночитаемая привязка, а не картинка.</td></tr>
+                  <tr><td><strong>Коллизия</strong></td><td>Пересечение или конфликт элементов модели, мешающий строительству, монтажу или эксплуатации.</td></tr>
+                  <tr><td><strong>AIM / ЭИМ</strong></td><td>Эксплуатационная информационная модель: оборудование, гарантии, регламенты, история обслуживания.</td></tr>
+                  <tr><td><strong>Цифровой двойник</strong></td><td>Модель, связанная с фактическими данными и мониторингом реального объекта; позволяет прогнозировать состояние.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout success mt-3">
+              <strong>Одна фраза для старта.</strong> «BIM — это не программа и не 3D-картинка, а способ хранить и передавать информацию об объекте так, чтобы ею пользовались на всех стадиях жизненного цикла».
+            </div>
+          </section>
+
+          <section class="cheat-sheet anchor-offset" id="lod">
+            <h3><span class="badge badge-brand">02</span> LOD: уровни проработки</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>LOD</th><th>Название</th><th>Что есть</th><th>Задачи</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>100</strong></td><td>Концептуальный</td><td>Общая форма, габариты, примерная этажность.</td><td>Концепция, ТЭО, выбор варианта.</td></tr>
+                  <tr><td><strong>200</strong></td><td>Приближённый</td><td>Толщина стен, материалы, примерное расположение окон и дверей.</td><td>Ранние планировки, предварительные объёмы.</td></tr>
+                  <tr><td><strong>300</strong></td><td>Детальный</td><td>Точная геометрия, материалы, отделка, спецификации.</td><td>Проектная документация, сметы, закупки.</td></tr>
+                  <tr><td><strong>350</strong></td><td>Для строительства</td><td>Детали узлов, привязки, монтажные допуски.</td><td>Рабочая документация, монтаж, координация.</td></tr>
+                  <tr><td><strong>400</strong></td><td>Изготовление и сборка</td><td>Сборка, сварка, армирование, детали изготовления.</td><td>Производство конструкций, монтажные схемы.</td></tr>
+                  <tr><td><strong>500</strong></td><td>Исполнительный</td><td>Фактическое исполнение, изменения и отклонения.</td><td>Эксплуатация, исполнительная модель As-Built.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout warn mt-3">
+              <strong>Спорная таблица.</strong> В некоторых учебных материалах LOD 400 называют «исполнительным». Безопасный ответ: 400 — изготовление и монтаж, 500 — фактическое исполнение «как построено». Если преподаватель ждёт формулировку из своей таблицы — назовите её и добавьте, что по смыслу As-Built всё-таки 500.
+            </div>
+            <p class="mt-2"><strong>Что спросят:</strong> «Какой LOD нужен для смет и закупок?» — LOD 300. «Чем 350 отличается от 400?» — 350 даёт узлы и допуски для монтажа, 400 — данные для изготовления конструкций.</p>
+          </section>
+
+          <section class="cheat-sheet anchor-offset" id="dims">
+            <h3><span class="badge badge-brand">03</span> 4D, 5D и управление стройкой</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Понятие</th><th>Формула</th><th>Что даёт</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>4D</strong></td><td>3D + время</td><td>Привязка элементов к задачам календарного графика, проигрывание стройки, поиск технологических разрывов.</td></tr>
+                  <tr><td><strong>5D</strong></td><td>3D + стоимость</td><td>Объёмы, сметы, бюджет, анализ затрат, поиск расхождений и перерасхода.</td></tr>
+                  <tr><td><strong>QTO</strong></td><td>Quantity Take-Off</td><td>Автоматический подсчёт количеств по модели: бетон, стены, окна, оборудование. Исходные данные для смет, но не замена сметчика.</td></tr>
+                  <tr><td><strong>LPS</strong></td><td>Last Planner System</td><td>Вытягивающее планирование от потребностей следующих этапов, короткие циклы, раннее снятие ограничений.</td></tr>
+                  <tr><td><strong>PPC</strong></td><td>Percent Plan Complete</td><td>Процент запланированных задач, выполненных в срок. Низкий PPC — сигнал проблем планирования и скрытых ограничений.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mt-2"><strong>Ограничения</strong> — отсутствие материалов, чертежей, фронта работ, техники, разрешений. Их снимают до начала недельного цикла, иначе задача снова сорвётся.</p>
+            <div class="callout mt-3">
+              <strong>Экономический эффект.</strong> Ранние коллизии, точные объёмы, логистика и контроль сроков. Но BIM не экономит автоматически: эффект зависит от качества модели, дисциплины данных и управленческих решений.
+            </div>
+          </section>
+
+          <section class="cheat-sheet anchor-offset" id="verification">
+            <h3><span class="badge badge-brand">04</span> Верификация и валидация</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th></th><th>Верификация</th><th>Валидация</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Вопрос</strong></td><td>«Правильно ли мы строим?»</td><td>«То ли мы построили?»</td></tr>
+                  <tr><td><strong>Что проверяют</strong></td><td>Соответствие требованиям, проекту, нормам, BEP.</td><td>Соответствие реальному объекту и потребностям заказчика.</td></tr>
+                  <tr><td><strong>Кто участвует</strong></td><td>Проектировщик, BIM-координатор, эксперт.</td><td>Технадзор, стройконтроль, заказчик, эксплуатация.</td></tr>
+                  <tr><td><strong>Инструменты</strong></td><td>Правила, чек-листы, проверка данных, коллизии.</td><td>Облако точек, обследование, приёмка, испытания.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h4 class="mt-3">Приёмка и исполнительная документация</h4>
+            <ul class="tick-list">
+              <li>Исполнительная модель, акты скрытых работ, сертификаты, журналы, геодезические схемы.</li>
+              <li><strong>КС-11</strong> — приёмка законченного строительством объекта; <strong>КС-14</strong> — ввод в эксплуатацию.</li>
+              <li>Электронная подпись придаёт документам юридическую силу.</li>
+              <li><strong>ГОСТ Р 70108-2025</strong> закрепляет включение электронной исполнительной документации в информационную модель.</li>
+            </ul>
+            <div class="callout mt-3">
+              <strong>Как не перепутать.</strong> Верификация — про соответствие требованиям. Валидация — про соответствие реальности и пользе. Если сомневаетесь, произнесите оба вопроса: «правильно ли строим» и «то ли построили».
+            </div>
+          </section>
+
+          <section class="cheat-sheet anchor-offset" id="collisions">
+            <h3><span class="badge badge-brand">05</span> Коллизии и координация</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Вид</th><th>Что происходит</th><th>Пример</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Жёсткая</strong></td><td>Реальное геометрическое пересечение.</td><td>Труба проходит сквозь балку.</td></tr>
+                  <tr><td><strong>Мягкая (допусковая)</strong></td><td>Пересечения нет, но нарушен зазор или допуск.</td><td>Воздуховод слишком близко к стене, мешает обслуживанию.</td></tr>
+                  <tr><td><strong>Логическая</strong></td><td>Конфликт параметров, сроков или последовательности.</td><td>Оборудование монтируют раньше фундамента.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h4 class="mt-3">Процесс за 6 шагов</h4>
+            <ol class="number-list">
+              <li>Договориться о матрице коллизий: что критично, какие зазоры обязательны.</li>
+              <li>Собрать сводную модель в единых координатах, единицах и уровнях.</li>
+              <li>Запустить проверку по наборам элементов и правилам.</li>
+              <li>Оформить замечания в BCF и назначить ответственных.</li>
+              <li>Исправить и повторно проверить. Закрыть только после подтверждения.</li>
+              <li>Вести протоколы и статистику: сколько критичных, сколько закрыто, что просрочено.</li>
+            </ol>
+            <p class="mt-2"><strong>BCF</strong> хранит текст замечания, автора, статус, вид и координаты элемента. <strong>BIM-координатор</strong> назначает ответственных и следит, чтобы коллизии не потерялись.</p>
+            <div class="callout warn mt-3">
+              <strong>Не путайте.</strong> Коллизия — геометрический или логический конфликт. Ошибка данных — пустая марка, неверный класс бетона, отсутствующий атрибут. Это разные проверки.
+            </div>
+          </section>
+
+          <section class="cheat-sheet anchor-offset" id="norms">
+            <h3><span class="badge badge-brand">06</span> Нормативная база</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Документ</th><th>Что регулирует</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>ГрК РФ, ст. 57.5</strong></td><td>Понятие информационной модели ОКС, формирование и ведение модели застройщиком.</td></tr>
+                  <tr><td><strong>СП 333.1325800.2020</strong></td><td>Правила формирования информационной модели ОКС на стадиях жизненного цикла. Главный профильный документ по BIM.</td></tr>
+                  <tr><td><strong>ПП РФ № 87</strong></td><td>Состав разделов проектной документации и требования к их содержанию.</td></tr>
+                  <tr><td><strong>ПП РФ № 331</strong></td><td>Случаи обязательного формирования и ведения информационной модели ОКС.</td></tr>
+                  <tr><td><strong>384-ФЗ</strong></td><td>Технический регламент о безопасности зданий и сооружений.</td></tr>
+                  <tr><td><strong>СП 63.13330.2018</strong></td><td>Бетонные и железобетонные конструкции: расчёт, армирование, защитный слой.</td></tr>
+                  <tr><td><strong>ГОСТ 21.501-2018</strong></td><td>Правила выполнения рабочей документации архитектурных и конструктивных решений.</td></tr>
+                  <tr><td><strong>СП 20.13330.2016</strong></td><td>Нагрузки и воздействия: постоянные, временные, особые, сочетания.</td></tr>
+                  <tr><td><strong>ГОСТ Р 70108-2025</strong></td><td>Электронная исполнительная документация и её включение в информационную модель.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout mt-3">
+              <strong>Если не помните год.</strong> Называйте документ и его смысл: «действующий СП 30.13330 по внутреннему водопроводу и канализации». Неверный год хуже, чем его отсутствие.
+            </div>
+          </section>
+
+          <section class="cheat-sheet anchor-offset" id="renga">
+            <h3><span class="badge badge-brand">07</span> Renga: коротко и точно</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Вопрос</th><th>Ответ</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Файлы</strong></td><td>Проект — <code>.rnp</code>, шаблон — <code>.rnt</code>. Формат <code>.renga</code> не существует.</td></tr>
+                  <tr><td><strong>Единицы</strong></td><td>Миллиметры, масштаб 1:1. Сетка рабочей плоскости 100 и 1000 мм, привязка — Shift.</td></tr>
+                  <tr><td><strong>Уровень и плоскость</strong></td><td>Уровень задаёт высотную отметку. Рабочая плоскость — плоскость текущего уровня, на которой строят.</td></tr>
+                  <tr><td><strong>Тип и стиль</strong></td><td>Тип — группа объектов одного инструмента с одинаковым набором данных. Стиль — вариант исполнения внутри типа. «Семейства» в Renga нет.</td></tr>
+                  <tr><td><strong>Информация об объекте</strong></td><td>Параметры (заполняет пользователь), расчётные характеристики (система по геометрии), свойства (пользователь создаёт сам).</td></tr>
+                  <tr><td><strong>Свойства</strong></td><td>11 типов данных: действительное и целое число, строка, длина, площадь, объём, масса, угол, булевый, логический, перечисление.</td></tr>
+                  <tr><td><strong>Профили</strong></td><td>Формы сечений для балок, колонн, пластин и отверстий. Сетка 10 и 100 мм, привязка — Shift.</td></tr>
+                  <tr><td><strong>Документы</strong></td><td>Виды вставляются в чертежи инструментом «Вид». Спецификации создаются в Обозревателе проекта и связаны с моделью.</td></tr>
+                  <tr><td><strong>IFC</strong></td><td>Экспорт модели и открытие как нового проекта с преобразованием в <code>.rnp</code>. Не рабочий формат проекта.</td></tr>
+                  <tr><td><strong>DWG/DXF/PDF</strong></td><td>Только чертежи. Из 3D-вида модели в DWG не выгружают.</td></tr>
+                  <tr><td><strong>Совместная работа</strong></td><td>Сервер, синхронизация вручную или автоматически, работа offline. Функция отмечена как PRO.</td></tr>
+                  <tr><td><strong>Автосохранение</strong></td><td>Резервная копия каждые 15 минут.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout warn mt-3">
+              <strong>«Сборка» — не федерация.</strong> В Renga «Сборка» — объект/стиль для изделий и вспомогательных элементов. Сводная модель — сервер совместной работы или импорт IFC в единых координатах.
+            </div>
+          </section>
+
+          <section class="cheat-sheet anchor-offset" id="numbers">
+            <h3><span class="badge badge-brand">08</span> Цифры для ответа</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Число</th><th>Что означает</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>7</strong></td><td>Стадий жизненного цикла: изыскания, проектирование, строительство, эксплуатация, реконструкция, капремонт, снос.</td></tr>
+                  <tr><td><strong>6</strong></td><td>Уровней LOD в конспекте: 100, 200, 300, 350, 400, 500.</td></tr>
+                  <tr><td><strong>3</strong></td><td>Вида коллизий: жёсткая, мягкая (допусковая), логическая.</td></tr>
+                  <tr><td><strong>5</strong></td><td>Шагов формулы ответа: определение → механизм → пример → норма/инструмент → вывод.</td></tr>
+                  <tr><td><strong>100 / 20 / 15 м</strong></td><td>Уникальный объект: высота или пролёт более 100 м, консоль более 20 м, заглубление более 15 м.</td></tr>
+                  <tr><td><strong>100 / 1000 мм</strong></td><td>Сетка рабочей плоскости Renga: тонкие и толстые линии.</td></tr>
+                  <tr><td><strong>10 / 100 мм</strong></td><td>Сетка редактора профилей Renga.</td></tr>
+                  <tr><td><strong>11</strong></td><td>Типов данных свойств в Renga.</td></tr>
+                  <tr><td><strong>4</strong></td><td>Визуальных стиля Renga: каркас, монохромный, цветной, текстурированный.</td></tr>
+                  <tr><td><strong>15 мин</strong></td><td>Интервал автосохранения резервной копии в Renga.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="mt-2"><strong>PPC</strong> — не фиксированная норма, а показатель выполнения плана. Не называйте «правильный PPC = 100%»: высокий PPC бывает и при слабом плане.</p>
+          </section>
+
+          <section class="cheat-sheet anchor-offset" id="asbuilt">
+            <h3><span class="badge badge-brand">09</span> As-Designed, As-Built и AIM</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Модель</th><th>Что отражает</th><th>Кому нужна</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>As-Designed</strong></td><td>Проектное решение «как задумано».</td><td>Проектировщику, заказчику, строителю.</td></tr>
+                  <tr><td><strong>As-Built</strong></td><td>Фактически построенный объект с изменениями и отклонениями.</td><td>Заказчику, технадзору, эксплуатации.</td></tr>
+                  <tr><td><strong>AIM / ЭИМ</strong></td><td>Эксплуатационная модель: оборудование, гарантии, регламенты, история.</td><td>Управляющей компании, службе эксплуатации.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h4 class="mt-3">Что меняется при переходе к AIM</h4>
+            <div class="note-grid">
+              <div class="note-box">
+                <h4>Удаляют</h4>
+                <ul class="tick-list">
+                  <li>Стройгородок и временные здания.</li>
+                  <li>Краны и временные дороги.</li>
+                  <li>Временные элементы стройплощадки.</li>
+                </ul>
+              </div>
+              <div class="note-box">
+                <h4>Добавляют</h4>
+                <ul class="tick-list">
+                  <li>Паспорта оборудования и гарантии.</li>
+                  <li>Регламенты и ответственных.</li>
+                  <li>Историю обслуживания и данные мониторинга.</li>
+                </ul>
+              </div>
+            </div>
+            <p class="mt-2"><strong>Цифровой паспорт здания</strong> — «медицинская карта» объекта: характеристики конструкций, фактические отметки и отклонения, история ремонтов, данные оборудования и обслуживания. Связан с CMMS, BMS/SCADA, ГИС ЖКХ и цифровым двойником.</p>
+            <div class="callout mt-3">
+              <strong>ППР в эксплуатации</strong> — планово-предупредительные ремонты. Не путать с проектом производства работ на стройке. <strong>CMMS</strong> — управление ТОиР, <strong>BMS</strong> — управление инженерными системами, <strong>SCADA</strong> — сбор и диспетчерское управление.
+            </div>
+          </section>
+
+          <section class="cheat-sheet anchor-offset" id="formula">
+            <h3><span class="badge badge-brand">10</span> Формула ответа и спасательные фразы</h3>
+            <div class="formula-box mb-3">Определение → механизм → пример → норма или инструмент → вывод</div>
+            <ol class="number-list">
+              <li><strong>Определение.</strong> Одна точная фраза, без истории и смежных тем.</li>
+              <li><strong>Механизм.</strong> Как это работает: что во что превращается, кто участвует, что происходит с данными.</li>
+              <li><strong>Пример.</strong> Стена с атрибутами, коллизия трубы с балкой, BCF-замечание, верификация модели.</li>
+              <li><strong>Норма или инструмент.</strong> СП, ГОСТ, формат или функция программы. Если номер не помните — назовите смысл документа.</li>
+              <li><strong>Вывод.</strong> Зачем это проекту, стройке или эксплуатации. Одно предложение.</li>
+            </ol>
+            <h4 class="mt-3">Если ответ «не знаю»</h4>
+            <p>Не молчите. Начните с того, что знаете: «Это относится к стадии эксплуатации, поэтому отвечу через AIM и цифровой паспорт». Затем дайте определение, пример и связь с BIM. Частичный структурированный ответ лучше молчания.</p>
+            <h4 class="mt-3">Красные флаги</h4>
+            <ul class="tick-list">
+              <li>«BIM — это Renga / Revit / ArchiCAD». Это программы, поддерживающие BIM.</li>
+              <li>«LOD — это просто картинки». LOD — требования к полноте проработки.</li>
+              <li>«IFC — формат проекта Renga». Проект — <code>.rnp</code>, IFC — обмен.</li>
+              <li>«Сборка объединяет файлы разделов». Сводная модель — сервер или IFC.</li>
+              <li>«Модель экспортируется в DWG». В DWG/DXF — только чертежи.</li>
+            </ul>
+            <div class="callout success mt-3">
+              <strong>Универсальный ответ про Renga.</strong> «Renga — BIM-система. Проект хранится в <code>.rnp</code>, шаблон — в <code>.rnt</code>. Модель строится по уровням и рабочей плоскости в миллиметрах в масштабе 1:1. Объекты делятся на типы, внутри типов настраиваются стили. Данные делятся на параметры, расчётные характеристики и свойства. Из модели получают виды, чертежи и спецификации, для обмена используют IFC, совместная работа идёт через сервер синхронизации».
+            </div>
+          </section>
+
+        </div>
+
+        <div class="btn-row mt-4" style="justify-content:center">
+          <a class="btn btn-primary" href="exam.html">Перейти к вопросам</a>
+          <a class="btn btn-secondary" href="trainer.html">Проверить себя</a>
+          <a class="btn btn-ghost" href="notes.html">Открыть конспект</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo" data-logo></span>
+          <p>Учебный сайт для подготовки к экзамену по ПМ.03. BIM, Renga и смежные модули — в одном месте.</p>
+        </div>
+        <div class="footer-links">
+          <a href="topics.html">Темы</a>
+          <a href="notes.html">Конспект</a>
+          <a href="renga.html">Renga</a>
+          <a href="exam.html">Экзамен</a>
+          <a href="trainer.html">Тренажёр</a>
+          <a href="cards.html">Карточки</a>
+          <a href="cheatsheets.html">Шпаргалки</a>
+          <a href="checklist.html">План</a>
+          <a href="search.html">Поиск</a>
+          <a href="sources.html">Источники</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> · учебные материалы</span>
+        <span>Не официальное пособие. Проверяйте данные по актуальной версии Renga и действующим нормативам.</span>
+      </div>
+    </div>
+  </footer>
+
+<script src="assets/js/data-core.js"></script>
+<script src="assets/js/data-cards.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/supabase-config.js"></script>
+<script src="assets/js/cloud.js"></script>
+</body>
+</html>
