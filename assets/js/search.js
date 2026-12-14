@@ -45,6 +45,22 @@
 
   (BIM.search || []).forEach(add);
 
+  (window.BIM_TOPICS || []).forEach(function (topic) {
+    if (!topic || topic.status === 'draft' || !topic.page) return;
+    var keywords = [topic.module, topic.shortTitle]
+      .concat(topic.tags || [])
+      .concat((topic.terms || []).map(function (term) { return term.term + ' ' + term.def; }))
+      .concat((topic.content || []).map(function (item) { return item.title; }))
+      .join(' ');
+    add({
+      title: topic.title,
+      desc: topic.definition,
+      url: topic.page,
+      cat: 'Тема',
+      keywords: keywords
+    });
+  });
+
   (BIM.cards || []).forEach(function (card) {
     add({
       title: card.term,

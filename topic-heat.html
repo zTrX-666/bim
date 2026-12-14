@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Основы строительной теплотехники · ПМ.03</title>
+  <meta name="description" content="Строительная теплотехника — область строительной физики, которая изучает теплопередачу, влажностный режим и воздухопроницаемость ограждающих конструкций. Её задача — обеспечить нор">
+  <meta name="theme-color" content="#f4f8fc">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="read-bar" aria-hidden="true"><i data-read-progress></i></div>
+
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ПМ.03 — BIM и Renga, на главную"><span class="logo" data-logo></span></a>
+      <nav class="nav" id="siteNav" aria-label="Основная навигация">
+        <a class="nav-link" data-page="index.html" href="index.html">Главная</a>
+        <a class="nav-link is-active" data-page="topics.html" href="topics.html" aria-current="page">Темы</a>
+        <a class="nav-link" data-page="notes.html" href="notes.html">Конспект</a>
+        <a class="nav-link" data-page="renga.html" href="renga.html">Renga</a>
+        <a class="nav-link" data-page="exam.html" href="exam.html">Экзамен</a>
+        <a class="nav-link" data-page="trainer.html" href="trainer.html">Тренажёр</a>
+        <a class="nav-link" data-page="cards.html" href="cards.html">Карточки</a>
+        <details class="nav-more">
+          <summary class="nav-link" data-pages="cheatsheets.html,checklist.html,search.html,sources.html">Ещё
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="nav-more-menu">
+            <a data-page="cheatsheets.html" href="cheatsheets.html">Шпаргалки</a>
+            <a data-page="checklist.html" href="checklist.html">План на 7 дней</a>
+            <a data-page="search.html" href="search.html">Поиск</a>
+            <a data-page="sources.html" href="sources.html">Источники</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="search.html" title="Поиск (Ctrl+K)" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </a>
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Переключить тему" title="Тема">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+  <section class="page-hero topic-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span>/</span><a href="topics.html">Темы</a><span>/</span><span>Строительная теплотехника</span></nav>
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow">Тема 06 · ОП.03 · СП 50.13330</div>
+            <h1>Основы строительной теплотехники</h1>
+            <p class="lead">Три способа передачи тепла, термическое сопротивление, влага в стене и требования СП 50.13330.2024.</p>
+            <div class="meta-row"><span class="chip">теплотехника</span><span class="chip">СП 50</span><span class="chip">утеплитель</span><span class="chip">паропроницаемость</span><span class="chip">теплопотери</span></div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="topics.html">Карта тем</a>
+            <a class="btn btn-ghost" href="topic-materials.html">Следующая тема</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section topic-body">
+      <div class="container narrow">
+        <nav class="topic-toc" aria-label="На этой странице">
+          <span class="topic-toc-label">На странице</span>
+          <a href="#definition">Определение</a>
+          <a href="#terms">Термины</a>
+          <a href="#content">Разбор</a>
+          <a href="#example">Пример</a>
+          <a href="#norms">Нормы</a>
+          <a href="#questions">Вопросы</a>
+          <a href="#flashcards">Карточки</a>
+          <a href="#sources">Источники</a>
+        </nav>
+
+        <section class="topic-block" id="definition">
+          <div class="topic-block-head"><span class="topic-step">01</span><h2>Определение</h2></div>
+          <div class="definition">Строительная теплотехника — область строительной физики, которая изучает теплопередачу, влажностный режим и воздухопроницаемость ограждающих конструкций. Её задача — обеспечить нормируемую тепловую защиту здания, комфортный микроклимат помещений и защиту конструкций от конденсата, промерзания и преждевременного разрушения.</div>
+        </section>
+
+        <section class="topic-block" id="terms">
+          <div class="topic-block-head"><span class="topic-step">02</span><h2>Ключевые термины</h2></div>
+          <dl class="term-grid grid grid-2"><div class="term-card"><dt>Теплопроводность</dt><dd>Передача тепла через твёрдое тело за счёт движения молекул. Через стену тепло уходит именно так; чем ниже λ материала, тем лучше он сохраняет тепло.</dd></div><div class="term-card"><dt>Конвекция</dt><dd>Передача тепла движущимся воздухом или жидкостью. Тёплый воздух поднимается, холодный опускается; конвекция работает у окон, вентиляционных каналов и воздушных прослоек.</dd></div><div class="term-card"><dt>Излучение</dt><dd>Передача тепла электромагнитными волнами. Солнце нагревает фасад, а горячая поверхность отдаёт тепло окружающим конструкциям.</dd></div><div class="term-card"><dt>Термическое сопротивление R</dt><dd>Способность конструкции сопротивляться теплопередаче. Для однородного слоя R = δ/λ, где δ — толщина в метрах, λ — коэффициент теплопроводности, Вт/(м·°C). Чем больше R, тем теплее конструкция.</dd></div><div class="term-card"><dt>λ</dt><dd>Коэффициент теплопроводности материала, Вт/(м·°C). Чем ниже λ, тем лучше материал удерживает тепло. У утеплителей λ существенно ниже, чем у бетона или кирпича.</dd></div><div class="term-card"><dt>Паропроницаемость</dt><dd>Способность материала пропускать водяной пар. В многослойной стене паропроницаемость должна возрастать от внутренней поверхности к наружной, иначе влага задержится внутри.</dd></div><div class="term-card"><dt>Мостик холода</dt><dd>Участок конструкции с пониженным термическим сопротивлением: угол стены, стык панелей, балконная плита, примыкание окна. Через него теплопотери выше, а риск конденсата больше.</dd></div><div class="term-card"><dt>Инфильтрация</dt><dd>Проникновение наружного воздуха внутрь через щели, стыки, окна и двери. Инфильтрация уносит тепло и требует герметизации и вентиляции с балансом притока и вытяжки.</dd></div></dl>
+        </section>
+
+        <section class="topic-block" id="content">
+          <div class="topic-block-head"><span class="topic-step">03</span><h2>Разбираем по пунктам</h2></div>
+          <div class="topic-points"><article class="topic-point"><span class="topic-point-num" aria-hidden="true">01</span><div class="topic-point-body"><h3>Три механизма теплопередачи</h3><p>Тепло передаётся теплопроводностью (через материал), конвекцией (движущимся воздухом или жидкостью) и излучением (электромагнитными волнами). В реальной стене работают все три механизма: материал проводит тепло, воздушные прослойки и щели добавляют конвекцию, поверхности излучают тепло. Поэтому утепление — это не только «толщина», но и герметичность, отсутствие продувания и правильная последовательность слоёв.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">02</span><div class="topic-point-body"><h3>Термическое сопротивление и коэффициент λ</h3><p>Для однородного слоя R = δ/λ. Если стена из бетона λ ≈ 1,7 Вт/(м·°C), а толщина 0,2 м, то R ≈ 0,12 м²·°C/Вт — этого мало для холодного климата. Утеплитель с λ ≈ 0,04 при толщине 0,15 м даёт R ≈ 3,75. Коэффициент теплопередачи k = 1/R показывает, сколько тепла проходит через 1 м² при разнице температур 1 °C. На экзамене важно помнить обратную зависимость: больше R — меньше k — теплее.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">03</span><div class="topic-point-body"><h3>СП 50.13330.2024 — действующий документ</h3><p>Тепловую защиту зданий регулирует СП 50.13330.2024 «Тепловая защита зданий», который заменил СП 50.13330.2012 с 16 июня 2024 года. Он распространяется на проектирование тепловой защиты строящихся и реконструируемых жилых, общественных, производственных, сельскохозяйственных и складских зданий общей площадью более 50 м². Документ нормирует приведённое сопротивление теплопередаче ограждений, удельную теплозащитную характеристику, температуру на внутренних поверхностях и контроль показателей.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">04</span><div class="topic-point-body"><h3>Что изменилось в 2024 году</h3><p>Новая редакция ужесточила требования к энергоэффективности и ввела дополнительные требования к контролю теплотехнических показателей. Из требований к покрытиям и перекрытиям зданий второй и третьей категории исключили снижение региональным коэффициентом — ориентир стал единым. Для проектировщика это означает, что ссылка на старый СП 50.13330.2012 в пояснительной записке — ошибка, а расчёт нужно выполнять по действующей редакции.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">05</span><div class="topic-point-body"><h3>Влага разрушает теплозащиту</h3><p>В воздухе помещений всегда есть влага от дыхания, готовки и душа. Если она конденсируется в стене или утеплителе, теплопроводность резко возрастает: мокрый утеплитель почти не греет. Появляются плесень, грибок, коррозия арматуры и разрушение отделки. Поэтому теплотехнический расчёт всегда связан с влажностным режимом, вентиляцией и пароизоляцией, а не только с толщиной утеплителя.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">06</span><div class="topic-point-body"><h3>Правило паропроницаемости</h3><p>В многослойной стене паропроницаемость должна увеличиваться от внутренней поверхности к наружной: внутренние слои делают более паронепроницаемыми, наружные — более паропроницаемыми. Тогда влага может выйти наружу. Если поставить плотный слой снаружи, пар задержится в конструкции, утеплитель намокнет, а зимой вода замёрзнет и разорвёт материал. Это классическая ошибка при утеплении изнутри.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">07</span><div class="topic-point-body"><h3>Воздухопроницаемость и инфильтрация</h3><p>Через щели, стыки панелей, притворы окон и дверей наружный воздух проникает внутрь. Это инфильтрация: она увеличивает теплопотери и может вызывать дискомфорт у окон. Современные окна герметичны, поэтому обязательна управляемая вентиляция. Нельзя просто «заклеить всё»: без притока воздуха растут влажность и концентрация CO₂, появляется конденсат.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">08</span><div class="topic-point-body"><h3>Материалы и конструкции</h3><p>Для утепления применяют минеральную вату (негорючая, паропроницаемая), пенополистирол (низкая λ, но горючий), экструдированный пенополистирол (прочный, мало впитывает влагу), пенополиуретан (напыляемый, бесшовный). Однослойная монолитная стена в холодном климате требует утепления: применяют трёхслойные стены с гибкими связями, навесные вентилируемые фасады или штукатурные фасады по утеплителю. Выбор зависит от климата, пожарных требований и эксплуатации.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">09</span><div class="topic-point-body"><h3>Теплотехника в информационной модели</h3><p>В модели каждый материал должен иметь атрибуты: λ, плотность, толщину, паропроницаемость, класс пожарной опасности. По этим данным можно собрать слоистую конструкцию, посчитать R по слоям и проверить соответствие СП 50.13330.2024 в расчётной программе. Renga хранит геометрию и атрибуты, но теплотехнический расчёт выполняет специализированное ПО; модель лишь обеспечивает исходные данные и позволяет проверить, что материалы заданы корректно.</p></div></article></div>
+        </section>
+
+        <section class="topic-block" id="example">
+          <div class="topic-block-head"><span class="topic-step">04</span><h2>Пример в Renga</h2></div>
+          <div class="callout topic-example">
+            <strong>Пример в Renga: слоистая стена и теплотехнические атрибуты</strong>
+            <p>Создаём в Renga стену и задаём многослойный стиль: керамический блок 250 мм, минеральная вата 150 мм, вентилируемый зазор, облицовка. Для каждого материала заполняем λ и толщину. Формируем спецификацию материалов и передаём данные в теплотехнический расчёт. Проверяем, что R стены не ниже нормируемого для климатического района, а паропроницаемость слоёв возрастает снаружи. Если в модели стоит утеплитель с неверной λ, расчёт покажет расхождение — это повод исправить библиотеку материалов.</p>
+          </div>
+        </section>
+
+        <section class="topic-block" id="norms">
+          <div class="topic-block-head"><span class="topic-step">05</span><h2>Нормативная база</h2></div>
+          <ul class="norm-list"><li class="norm-item"><div class="norm-name"><a class="" href="https://www.consultant.ru/cons/cgi/online.cgi?req=doc&amp;base=STR&amp;n=33661" target="_blank" rel="noopener noreferrer">СП 50.13330.2024 «Тепловая защита зданий» (актуализированная редакция СНиП 23-02-2003)</a></div><p>Нормируемое сопротивление теплопередаче, удельная теплозащитная характеристика, влажностный режим. Действует с 16.06.2024.</p></li><li class="norm-item"><div class="norm-name"><a class="" href="https://www.consultant.ru/cons/cgi/online.cgi?req=doc&amp;base=STR&amp;n=21021" target="_blank" rel="noopener noreferrer">СП 20.13330.2016 «Нагрузки и воздействия»</a></div><p>Климатические данные и нагрузки, используемые при теплотехнических расчётах.</p></li><li class="norm-item"><div class="norm-name"><a class="" href="https://www.consultant.ru/document/cons_doc_LAW_95720/" target="_blank" rel="noopener noreferrer">Федеральный закон от 30.12.2009 № 384-ФЗ «Технический регламент о безопасности зданий и сооружений»</a></div><p>Требования к микроклимату, энергоэффективности и безопасности эксплуатации.</p></li></ul>
+          <p class="small-note mt-2">Перед экзаменом сверьте действующую редакцию: документы обновляются, а формулировки в конспектах могут отставать.</p>
+        </section>
+
+        <section class="topic-block" id="questions">
+          <div class="topic-block-head"><span class="topic-step">06</span><h2>Вопросы к экзамену</h2></div>
+          <ol class="topic-questions"><li>Какие три способа передачи тепла рассматривает строительная теплотехника?</li><li>Что такое термическое сопротивление и от чего оно зависит?</li><li>Почему мокрый утеплитель перестаёт греть?</li><li>Как должны располагаться слои стены по паропроницаемости?</li><li>Какой документ регулирует тепловую защиту зданий в настоящее время?</li></ol>
+        </section>
+
+        <section class="topic-block" id="flashcards">
+          <div class="topic-block-head"><span class="topic-step">07</span><h2>Проверь себя</h2></div>
+          <p class="muted">Сначала сформулируйте ответ вслух, затем раскройте карточку.</p>
+          <div class="qa-list"><details class="qa-card"><summary><span class="qa-num">01</span><span class="qa-question">Как посчитать термическое сопротивление однородного слоя?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>R = δ/λ, где δ — толщина слоя в метрах, λ — коэффициент теплопроводности в Вт/(м·°C). Для многослойной конструкции сопротивления слоёв складываются.</p></div></details><details class="qa-card"><summary><span class="qa-num">02</span><span class="qa-question">Почему утеплитель нельзя мочить?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>Вода имеет высокую теплопроводность. Намокший утеплитель теряет теплозащитные свойства, в конструкции появляются плесень, грибок и разрушение. Поэтому важны пароизоляция, вентиляция и правильный порядок слоёв.</p></div></details><details class="qa-card"><summary><span class="qa-num">03</span><span class="qa-question">Каково правило паропроницаемости стены?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>Паропроницаемость должна возрастать от внутренней поверхности к наружной: внутренние слои менее паропроницаемые, наружные более. Иначе влага задержится в стене.</p></div></details><details class="qa-card"><summary><span class="qa-num">04</span><span class="qa-question">Какой СП регулирует тепловую защиту и что он заменил?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>СП 50.13330.2024 «Тепловая защита зданий». Он заменил СП 50.13330.2012 с 16 июня 2024 года.</p></div></details></div>
+        </section>
+
+        <section class="topic-block" id="sources">
+          <div class="topic-block-head"><span class="topic-step">08</span><h2>Источники</h2></div>
+          <div class="source-list"><div class="source-item"><div class="source-ico">01</div><div><h3>Учебные материалы по ОП.03, лекция 2</h3><p>Теплопередача, сопротивление, влажностный режим, утеплители. Формулировки переработаны.</p></div></div><div class="source-item"><div class="source-ico">02</div><div><h3>СП 50.13330.2024</h3><p>Нормативные требования к тепловой защите зданий.</p><p class="mt-2"><a class="source-link" href="https://www.consultant.ru/cons/cgi/online.cgi?req=doc&amp;base=STR&amp;n=33661" target="_blank" rel="noopener noreferrer">Официальный источник</a></p></div></div><div class="source-item"><div class="source-ico">03</div><div><h3>384-ФЗ «Технический регламент о безопасности зданий и сооружений»</h3><p>Требования безопасности и энергоэффективности.</p><p class="mt-2"><a class="source-link" href="https://www.consultant.ru/document/cons_doc_LAW_95720/" target="_blank" rel="noopener noreferrer">Официальный источник</a></p></div></div></div>
+        </section>
+
+        <nav class="topic-pager" aria-label="Соседние темы"><a class="pager-link" href="topic-loads.html"><span>Предыдущая тема</span><strong>Требования и нагрузки</strong></a><a class="pager-link pager-next" href="topic-materials.html"><span>Следующая тема</span><strong>Материалы и композиты</strong></a></nav>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo" data-logo></span>
+          <p>Учебный сайт для подготовки к экзамену по ПМ.03. BIM, Renga и смежные модули — в одном месте.</p>
+        </div>
+        <div class="footer-links">
+          <a href="topics.html">Темы</a>
+          <a href="notes.html">Конспект</a>
+          <a href="renga.html">Renga</a>
+          <a href="exam.html">Экзамен</a>
+          <a href="trainer.html">Тренажёр</a>
+          <a href="cards.html">Карточки</a>
+          <a href="cheatsheets.html">Шпаргалки</a>
+          <a href="checklist.html">План</a>
+          <a href="search.html">Поиск</a>
+          <a href="sources.html">Источники</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> · учебные материалы</span>
+        <span>Не официальное пособие. Проверяйте данные по актуальной версии Renga и действующим нормативам.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data-core.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/cloud.js"></script>
+</body>
+</html>

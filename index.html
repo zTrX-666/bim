@@ -228,7 +228,7 @@
               <h2>Главные темы</h2>
               <p>Если времени мало — начните с этих шести. Они дают каркас для большинства ответов.</p>
             </div>
-            <a class="btn btn-ghost btn-sm" href="topics.html">Все 12 тем</a>
+            <a class="btn btn-ghost btn-sm" href="topics.html">Все темы</a>
           </div>
 
           <div class="grid grid-3">
@@ -309,6 +309,31 @@
       </div>
     </section>
 
+    <section class="section" id="exam-topics" data-topic-section>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Подробные страницы · 17 тем</div>
+            <h2>Темы экзамена — по одной странице</h2>
+            <p>Все 17 тем собраны в отдельные страницы: определение, термины, разбор, пример в Renga, нормативы и вопросы. Откройте карту тем или найдите нужную через поиск.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="topics.html#exam-topics">Все темы</a>
+        </div>
+
+        <div class="cards-toolbar topic-toolbar">
+          <label class="field">
+            <span class="sr-only">Поиск по темам</span>
+            <input type="search" data-topic-filter placeholder="Найти тему: ТИМ, нагрузки, жизненный цикл…" autocomplete="off">
+          </label>
+          <span class="cards-counter" data-topic-count></span>
+        </div>
+
+        <div class="grid grid-3" data-topic-cards></div>
+
+        <div class="flashcard-panel mt-4" data-flashcard-deck aria-live="polite"></div>
+      </div>
+    </section>
+
     <section class="section-tight">
       <div class="container">
         <div class="card" style="padding:clamp(24px,4vw,38px);background:linear-gradient(135deg,color-mix(in srgb,var(--brand-light) 55%,var(--surface)),color-mix(in srgb,var(--brand-2-light) 45%,var(--surface)))">
@@ -369,6 +394,8 @@
   <script src="assets/js/data-core.js"></script>
   <script src="assets/js/data-cards.js"></script>
   <script src="assets/js/app.js"></script>
+  <script src="data/topics.js"></script>
+  <script src="assets/js/topics-ui.js"></script>
   <script src="assets/js/supabase-config.js"></script>
   <script src="assets/js/cloud.js"></script>
 </body>

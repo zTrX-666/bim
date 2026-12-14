@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Расчёт конструкций по предельным состояниям · ПМ.03</title>
+  <meta name="description" content="Предельное состояние — состояние строительной конструкции или основания, при котором объект перестаёт удовлетворять требованиям несущей способности или нормальной эксплуатации. Рас">
+  <meta name="theme-color" content="#f4f8fc">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="read-bar" aria-hidden="true"><i data-read-progress></i></div>
+
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="ПМ.03 — BIM и Renga, на главную"><span class="logo" data-logo></span></a>
+      <nav class="nav" id="siteNav" aria-label="Основная навигация">
+        <a class="nav-link" data-page="index.html" href="index.html">Главная</a>
+        <a class="nav-link is-active" data-page="topics.html" href="topics.html" aria-current="page">Темы</a>
+        <a class="nav-link" data-page="notes.html" href="notes.html">Конспект</a>
+        <a class="nav-link" data-page="renga.html" href="renga.html">Renga</a>
+        <a class="nav-link" data-page="exam.html" href="exam.html">Экзамен</a>
+        <a class="nav-link" data-page="trainer.html" href="trainer.html">Тренажёр</a>
+        <a class="nav-link" data-page="cards.html" href="cards.html">Карточки</a>
+        <details class="nav-more">
+          <summary class="nav-link" data-pages="cheatsheets.html,checklist.html,search.html,sources.html">Ещё
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="nav-more-menu">
+            <a data-page="cheatsheets.html" href="cheatsheets.html">Шпаргалки</a>
+            <a data-page="checklist.html" href="checklist.html">План на 7 дней</a>
+            <a data-page="search.html" href="search.html">Поиск</a>
+            <a data-page="sources.html" href="sources.html">Источники</a>
+          </div>
+        </details>
+      </nav>
+      <div class="header-tools">
+        <a class="icon-btn" href="search.html" title="Поиск (Ctrl+K)" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </a>
+        <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Переключить тему" title="Тема">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+  <section class="page-hero topic-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span>/</span><a href="topics.html">Темы</a><span>/</span><span>Предельные состояния</span></nav>
+        <div class="page-hero-row">
+          <div>
+            <div class="eyebrow">Тема 03 · ОП.03 · МДК 02.02</div>
+            <h1>Расчёт конструкций по предельным состояниям</h1>
+            <p class="lead">Две группы предельных состояний, расчётные и нормативные нагрузки, условие F ≤ Ф и типичные ошибки в ответе.</p>
+            <div class="meta-row"><span class="chip">ГОСТ 27751</span><span class="chip">СП 20</span><span class="chip">СП 63</span><span class="chip">нагрузки</span><span class="chip">прочность</span></div>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-secondary" href="topics.html">Карта тем</a>
+            <a class="btn btn-ghost" href="topic-buildings.html">Следующая тема</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section topic-body">
+      <div class="container narrow">
+        <nav class="topic-toc" aria-label="На этой странице">
+          <span class="topic-toc-label">На странице</span>
+          <a href="#definition">Определение</a>
+          <a href="#terms">Термины</a>
+          <a href="#content">Разбор</a>
+          <a href="#example">Пример</a>
+          <a href="#norms">Нормы</a>
+          <a href="#questions">Вопросы</a>
+          <a href="#flashcards">Карточки</a>
+          <a href="#sources">Источники</a>
+        </nav>
+
+        <section class="topic-block" id="definition">
+          <div class="topic-block-head"><span class="topic-step">01</span><h2>Определение</h2></div>
+          <div class="definition">Предельное состояние — состояние строительной конструкции или основания, при котором объект перестаёт удовлетворять требованиям несущей способности или нормальной эксплуатации. Расчёт по предельным состояниям — основной метод проектирования: мы не ищем «точное разрушение», а проверяем, что конструкция с учётом возможных отклонений нагрузок и прочности остаётся работоспособной.</div>
+        </section>
+
+        <section class="topic-block" id="terms">
+          <div class="topic-block-head"><span class="topic-step">02</span><h2>Ключевые термины</h2></div>
+          <dl class="term-grid grid grid-2"><div class="term-card"><dt>Предельное состояние</dt><dd>Состояние конструкции или основания, при котором оно перестаёт удовлетворять заданным требованиям: по несущей способности, деформациям, трещиностойкости, комфорту и т. п.</dd></div><div class="term-card"><dt>Первая группа</dt><dd>Предельные состояния по потере несущей способности: разрушение, потеря устойчивости, усталостное разрушение, опрокидывание, потеря несущей способности основания. Расчёт ведёт к аварийной ситуации.</dd></div><div class="term-card"><dt>Вторая группа</dt><dd>Предельные состояния по непригодности к нормальной эксплуатации: чрезмерные прогибы, недопустимое раскрытие трещин, колебания, осадки. Разрушения нет, но эксплуатировать нельзя.</dd></div><div class="term-card"><dt>Нормативная нагрузка</dt><dd>Нагрузка, соответствующая нормальным условиям эксплуатации. Используется для расчётов по второй группе и как база для получения расчётных значений.</dd></div><div class="term-card"><dt>Расчётная нагрузка</dt><dd>Нормативная нагрузка, умноженная на коэффициент надёжности по нагрузке γf. Используется для расчётов по первой группе.</dd></div><div class="term-card"><dt>γf</dt><dd>Коэффициент надёжности по нагрузке. Учитывает возможное превышение фактической нагрузки над нормативной. Значение зависит от вида нагрузки.</dd></div><div class="term-card"><dt>Расчётное сопротивление</dt><dd>Сопротивление материала, принимаемое в расчёте с учётом возможного снижения прочности. Для арматуры класса А400 по СП 63.13330.2018 с Изменением № 2 — 340 МПа.</dd></div><div class="term-card"><dt>Несущая способность</dt><dd>Максимальное усилие, которое элемент или основание способны воспринять без потери работоспособности. Обозначается как Ф в условии F ≤ Ф.</dd></div><div class="term-card"><dt>Особые предельные состояния</dt><dd>Состояния при экстремальных воздействиях и аварийных ситуациях, которые могут привести к разрушению с катастрофическими последствиями. В ГОСТ 27751-2014 выделены отдельно; для экзамена достаточно знать две основные группы.</dd></div></dl>
+        </section>
+
+        <section class="topic-block" id="content">
+          <div class="topic-block-head"><span class="topic-step">03</span><h2>Разбираем по пунктам</h2></div>
+          <div class="topic-points"><article class="topic-point"><span class="topic-point-num" aria-hidden="true">01</span><div class="topic-point-body"><h3>Зачем нужны две группы</h3><p>Конструкция может разрушиться — это первая группа. А может остаться целой, но прогнуться так, что треснет отделка, заклинит двери или нарушится работа оборудования — это вторая группа. Проектировщик проверяет обе: недостаточно доказать, что элемент не рухнет, если при этом он не годится для нормальной эксплуатации.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">02</span><div class="topic-point-body"><h3>Первая группа: прочность и устойчивость</h3><p>К первой группе относят разрушение любого характера, потерю устойчивости формы и положения, усталостное разрушение, опрокидывание, всплытие, потерю несущей способности основания. Расчёт выполняют по расчётным нагрузкам и расчётным сопротивлениям материалов: это наиболее неблагоприятное сочетание, при котором запас должен исключить аварию.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">03</span><div class="topic-point-body"><h3>Вторая группа: деформации и трещины</h3><p>Ко второй группе относят предельные прогибы и углы поворота, осадки оснований, предельную ширину раскрытия трещин, недопустимые колебания. Нормы задают предельные значения исходя из технологических, конструктивных и эстетических требований. Для железобетона это особенно важно: трещины и прогибы проверяют отдельно, даже если прочность обеспечена.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">04</span><div class="topic-point-body"><h3>Условие расчёта F ≤ Ф</h3><p>В общем виде расчёт записывают как F ≤ Ф, где F — усилие или напряжение от нагрузок, а Ф — несущая способность или расчётное сопротивление. Для каждого вида конструкции формула конкретизируется: изгибающий момент, продольная сила, поперечная сила, местное сжатие. Смысл один: воздействие не должно превышать способность элемента его воспринять.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">05</span><div class="topic-point-body"><h3>Почему разные нагрузки</h3><p>По первой группе считают по расчётным нагрузкам: γf &gt; 1 увеличивает нагрузку, создавая запас на её возможное превышение. По второй группе считают по нормативным нагрузкам, потому что прогибы и трещины проверяют при нормальной эксплуатации, а не при аварийном сочетании. Это не «разные нагрузки для удобства», а разные расчётные ситуации.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">06</span><div class="topic-point-body"><h3>Коэффициенты надёжности по нагрузке</h3><p>По СП 20.13330.2016 коэффициенты зависят от вида нагрузки. В учебных материалах приводят ориентиры: собственный вес — 1,1; пол — 1,3; полезная нагрузка — 1,2; снег — 1,4. Конкретное значение нужно смотреть в таблицах СП для соответствующей нагрузки и сочетания. На экзамене важно показать принцип: γf учитывает изменчивость нагрузки, а не «запас на всякий случай».</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">07</span><div class="topic-point-body"><h3>Материалы: расчётное сопротивление</h3><p>Для первой группы используют расчётные сопротивления материалов, а не средние паспортные значения. Для арматуры А400 с учётом Изменения № 2 к СП 63.13330.2018 расчётное сопротивление принято 340 МПа; значение 350 МПа в старых ответах — устаревшее. Для бетона учитывают класс по прочности, условия твердения и коэффициенты условий работы.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">08</span><div class="topic-point-body"><h3>Сочетания нагрузок</h3><p>На конструкцию действует не одна нагрузка, а несколько: постоянные, временные длительные, кратковременные, особые. Их объединяют в сочетания с коэффициентами сочетаний. Нельзя складывать все максимумы без учёта вероятности одновременного действия — это приводит к неэкономичным, но не обязательно безопасным решениям. Для первой группы рассматривают основные и особые сочетания.</p></div></article><article class="topic-point"><span class="topic-point-num" aria-hidden="true">09</span><div class="topic-point-body"><h3>Порядок проверки</h3><p>Сначала собирают нагрузки и сочетания, затем определяют усилия в элементах, после чего проверяют сечения по первой и второй группам. Для железобетона дополнительно проверяют трещиностойкость и прогибы. В информационной модели берут геометрию, материалы и нагрузки, но сам прочностной расчёт выполняют в расчётном комплексе; Renga не заменяет расчётчик.</p></div></article></div>
+        </section>
+
+        <section class="topic-block" id="example">
+          <div class="topic-block-head"><span class="topic-step">04</span><h2>Пример в Renga</h2></div>
+          <div class="callout topic-example">
+            <strong>Пример в Renga: плита перекрытия</strong>
+            <p>Моделируем монолитную плиту 6 × 6 м, задаём толщину 200 мм, бетон B25 и арматуру А400 в свойствах элементов. Из модели получаем геометрию, объём бетона и спецификацию арматуры. Далее инженер-конструктор переносит данные в расчётный комплекс, собирает нагрузки, проверяет прочность и прогиб. Если прогиб превышает предельный, увеличивают толщину или армирование — и возвращают изменение в модель. Renga обеспечивает исходные данные и координацию, но не выполняет расчёт по предельным состояниям.</p>
+          </div>
+        </section>
+
+        <section class="topic-block" id="norms">
+          <div class="topic-block-head"><span class="topic-step">05</span><h2>Нормативная база</h2></div>
+          <ul class="norm-list"><li class="norm-item"><div class="norm-name"><a class="" href="https://www.consultant.ru/cons/cgi/online.cgi?req=doc&amp;base=STR&amp;n=18605" target="_blank" rel="noopener noreferrer">ГОСТ 27751-2014 «Надежность строительных конструкций и оснований. Основные положения»</a></div><p>Классификация предельных состояний, первая и вторая группы, особые состояния.</p></li><li class="norm-item"><div class="norm-name"><a class="" href="https://www.consultant.ru/cons/cgi/online.cgi?req=doc&amp;base=STR&amp;n=21021" target="_blank" rel="noopener noreferrer">СП 20.13330.2016 «Нагрузки и воздействия»</a></div><p>Нагрузки, коэффициенты надёжности и сочетания. Действует с Изменением № 6 (2024).</p></li><li class="norm-item"><div class="norm-name"><a class="" href="https://www.consultant.ru/cons/cgi/online.cgi?req=doc&amp;base=STR&amp;n=23765" target="_blank" rel="noopener noreferrer">СП 63.13330.2018 «Бетонные и железобетонные конструкции. Основные положения»</a></div><p>Расчёт железобетона по прочности, деформациям и трещиностойкости. Действует с Изменениями № 1 и № 2; для А400 Rs = 340 МПа.</p></li><li class="norm-item"><div class="norm-name">СП 16.13330.2017 «Стальные конструкции»</div><p>Расчёт стальных элементов по предельным состояниям. Действует с Изменением № 6 (2024).</p></li><li class="norm-item"><div class="norm-name"><a class="" href="https://www.consultant.ru/cons/cgi/online.cgi?req=doc&amp;base=STR&amp;n=21146" target="_blank" rel="noopener noreferrer">СП 22.13330.2016 «Основания зданий и сооружений»</a></div><p>Расчёт оснований по деформациям и несущей способности.</p></li><li class="norm-item"><div class="norm-name"><a class="" href="https://www.consultant.ru/document/cons_doc_LAW_95720/" target="_blank" rel="noopener noreferrer">Федеральный закон от 30.12.2009 № 384-ФЗ «Технический регламент о безопасности зданий и сооружений»</a></div><p>Требования механической безопасности, которые обеспечиваются расчётом конструкций.</p></li></ul>
+          <p class="small-note mt-2">Перед экзаменом сверьте действующую редакцию: документы обновляются, а формулировки в конспектах могут отставать.</p>
+        </section>
+
+        <section class="topic-block" id="questions">
+          <div class="topic-block-head"><span class="topic-step">06</span><h2>Вопросы к экзамену</h2></div>
+          <ol class="topic-questions"><li>Что такое предельное состояние конструкции?</li><li>Назовите две группы предельных состояний и приведите примеры.</li><li>Почему по первой группе считают по расчётным нагрузкам, а по второй — по нормативным?</li><li>Запишите условие расчёта F ≤ Ф и объясните его смысл.</li><li>Почему для арматуры А400 принимают 340 МПа, а не 350 МПа?</li></ol>
+        </section>
+
+        <section class="topic-block" id="flashcards">
+          <div class="topic-block-head"><span class="topic-step">07</span><h2>Проверь себя</h2></div>
+          <p class="muted">Сначала сформулируйте ответ вслух, затем раскройте карточку.</p>
+          <div class="qa-list"><details class="qa-card"><summary><span class="qa-num">01</span><span class="qa-question">Что такое предельное состояние?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>Состояние конструкции или основания, при котором оно перестаёт удовлетворять заданным требованиям: несущей способности, нормальной эксплуатации, долговечности или комфорту.</p></div></details><details class="qa-card"><summary><span class="qa-num">02</span><span class="qa-question">Первая и вторая группы предельных состояний — в чём разница?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>Первая — потеря несущей способности: разрушение, потеря устойчивости, опрокидывание. Вторая — невозможность нормальной эксплуатации: чрезмерные прогибы, раскрытие трещин, колебания, осадки. По первой группе считают по расчётным нагрузкам, по второй — по нормативным.</p></div></details><details class="qa-card"><summary><span class="qa-num">03</span><span class="qa-question">Почему по второй группе используют нормативные нагрузки?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>Потому что проверяют нормальную эксплуатацию при обычных условиях, а не аварийную ситуацию. Запас по нагрузке здесь не нужен таким же, как для проверки на разрушение; важны предельные деформации и трещины.</p></div></details><details class="qa-card"><summary><span class="qa-num">04</span><span class="qa-question">Что означает условие F ≤ Ф?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>Усилие или напряжение от нагрузок (F) не должно превышать несущую способность или расчётное сопротивление элемента (Ф). Для разных конструкций F и Ф раскрываются через момент, продольную силу, напряжение и т. п.</p></div></details><details class="qa-card"><summary><span class="qa-num">05</span><span class="qa-question">Какое расчётное сопротивление арматуры А400 по СП 63.13330.2018 с Изменением № 2?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>340 МПа. Значение 350 МПа — устаревшее и на экзамене считается ошибкой.</p></div></details><details class="qa-card"><summary><span class="qa-num">06</span><span class="qa-question">Заменяет ли Renga расчёт по предельным состояниям?</span></summary><div class="qa-answer"><span class="qa-answer-label">Ответ</span><p>Нет. Renga даёт геометрию, материалы, атрибуты и спецификации. Прочностной расчёт выполняют в расчётном комплексе по ГОСТ 27751, СП 20.13330 и СП 63.13330; модель — источник исходных данных и место для внесения изменений.</p></div></details></div>
+        </section>
+
+        <section class="topic-block" id="sources">
+          <div class="topic-block-head"><span class="topic-step">08</span><h2>Источники</h2></div>
+          <div class="source-list"><div class="source-item"><div class="source-ico">01</div><div><h3>Учебные материалы по ОП.03</h3><p>Нагрузки, воздействия и расчёт конструкций. Формулировки переработаны.</p></div></div><div class="source-item"><div class="source-ico">02</div><div><h3>Чек-лист подготовки по ОП.03</h3><p>Две группы предельных состояний, условие F ≤ Ф, коэффициенты γf и значение Rs = 340 МПа для А400.</p></div></div><div class="source-item"><div class="source-ico">03</div><div><h3>ГОСТ 27751-2014</h3><p>Нормативное определение и классификация предельных состояний.</p><p class="mt-2"><a class="source-link" href="https://www.consultant.ru/cons/cgi/online.cgi?req=doc&amp;base=STR&amp;n=18605" target="_blank" rel="noopener noreferrer">Официальный источник</a></p></div></div><div class="source-item"><div class="source-ico">04</div><div><h3>СП 20.13330.2016 и СП 63.13330.2018</h3><p>Нагрузки, сочетания и расчёт железобетонных конструкций.</p><p class="mt-2"><a class="source-link" href="https://www.consultant.ru/cons/cgi/online.cgi?req=doc&amp;base=STR&amp;n=21021" target="_blank" rel="noopener noreferrer">Официальный источник</a></p></div></div></div>
+        </section>
+
+        <nav class="topic-pager" aria-label="Соседние темы"><a class="pager-link" href="topic-tim-law.html"><span>Предыдущая тема</span><strong>Правовая база ТИМ</strong></a><a class="pager-link pager-next" href="topic-buildings.html"><span>Следующая тема</span><strong>Здания и уникальные объекты</strong></a></nav>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo" data-logo></span>
+          <p>Учебный сайт для подготовки к экзамену по ПМ.03. BIM, Renga и смежные модули — в одном месте.</p>
+        </div>
+        <div class="footer-links">
+          <a href="topics.html">Темы</a>
+          <a href="notes.html">Конспект</a>
+          <a href="renga.html">Renga</a>
+          <a href="exam.html">Экзамен</a>
+          <a href="trainer.html">Тренажёр</a>
+          <a href="cards.html">Карточки</a>
+          <a href="cheatsheets.html">Шпаргалки</a>
+          <a href="checklist.html">План</a>
+          <a href="search.html">Поиск</a>
+          <a href="sources.html">Источники</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> · учебные материалы</span>
+        <span>Не официальное пособие. Проверяйте данные по актуальной версии Renga и действующим нормативам.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data-core.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/cloud.js"></script>
+</body>
+</html>

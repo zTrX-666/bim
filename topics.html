@@ -58,10 +58,10 @@
         <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span>/</span><span>Карта тем</span></nav>
         <div class="eyebrow">Содержание подготовки</div>
         <h1>Карта тем ПМ.03</h1>
-        <p class="lead">Двенадцать блоков: от базовых определений до эксплуатации и смежных МДК. Начните с базы, затем идите по модулям. Renga вынесена отдельно, потому что её термины спрашивают почти в любом билете.</p>
+        <p class="lead">17 отдельных тем экзамена и 12 обзорных блоков: от базовых определений до эксплуатации и смежных МДК. Начните с подробных страниц, затем проверьте себя по карте модулей и конспекту.</p>
         <div class="meta-row">
-          <span class="chip chip-brand">03.01 · проектирование</span>
-          <span class="chip chip-blue">03.02 · строительство</span>
+          <span class="chip chip-brand">17 экзаменационных тем</span>
+          <span class="chip chip-blue">03.01 · проектирование</span>
           <span class="chip chip-accent">03.03 · эксплуатация</span>
           <span class="chip">Renga</span>
           <span class="chip">смежные МДК</span>
@@ -72,10 +72,37 @@
     <section class="section-tight">
       <div class="container">
         <div class="feature-strip">
-          <div><b>12</b><span>тематических блоков</span></div>
+          <div><b>17</b><span>подробных тем</span></div>
+          <div><b>12</b><span>обзорных блоков</span></div>
           <div><b>3</b><span>модуля ПМ.03</span></div>
-          <div><b>1</b><span>программа — Renga</span></div>
           <div><b>7</b><span>дней плана</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="exam-topics" data-topic-section>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Подробные страницы</div>
+            <h2>17 тем экзамена</h2>
+            <p>Каждая тема — отдельная страница: определение, термины, 5–10 пунктов разбора, пример в Renga, нормативы с полными названиями, вопросы и флеш-карточки. Все 17 страниц готовы.</p>
+          </div>
+          <a class="btn btn-secondary btn-sm" href="cheatsheets.html">Шпаргалки</a>
+        </div>
+
+        <div class="cards-toolbar topic-toolbar">
+          <label class="field">
+            <span class="sr-only">Поиск по темам</span>
+            <input type="search" data-topic-filter placeholder="Найти тему: ТИМ, нагрузки, жизненный цикл…" autocomplete="off">
+          </label>
+          <span class="cards-counter" data-topic-count></span>
+        </div>
+
+        <div class="grid grid-3" data-topic-cards></div>
+
+        <div class="callout mt-3">
+          <strong>Что дальше.</strong> Все 17 страниц готовы: проверьте структуру, глубину и примеры. Если какая-то формулировка расходится с вашей методичкой — лучше исправить сейчас, а не за день до экзамена. Начните с тем, где больше всего пробелов, затем пройдите флеш-карточки и банк вопросов.
         </div>
       </div>
     </section>
@@ -286,6 +313,8 @@
   <script src="assets/js/data-core.js"></script>
   <script src="assets/js/data-cards.js"></script>
   <script src="assets/js/app.js"></script>
+  <script src="data/topics.js"></script>
+  <script src="assets/js/topics-ui.js"></script>
   <script src="assets/js/supabase-config.js"></script>
   <script src="assets/js/cloud.js"></script>
 </body>

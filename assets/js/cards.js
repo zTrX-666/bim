@@ -180,7 +180,7 @@
       html += '<h4 class="mt-3 mb-2">' + esc(topicLabel(key)) + ' <span class="muted tiny">(' + groups[key].length + ')</span></h4>';
       html += '<div class="table-wrap"><table class="table-compact"><thead><tr><th>Термин</th><th>Определение</th></tr></thead><tbody>';
       groups[key].forEach(function (card) {
-        html += '<tr><td><button type="button" class="btn btn-ghost btn-sm" data-card-id="' + esc(card.id) + '" style="padding:0;min-height:auto;text-align:left;font-weight:700">' + esc(card.term) + '</button></td><td>' + esc(card.def) + '</td></tr>';
+        html += '<tr><td><button type="button" class="btn btn-ghost btn-sm cards-list-btn" data-card-id="' + esc(card.id) + '">' + esc(card.term) + '</button></td><td>' + esc(card.def) + '</td></tr>';
       });
       html += '</tbody></table></div>';
     });
